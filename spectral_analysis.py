@@ -3,7 +3,7 @@ from astropy.io import fits
 from astropy.table import Table
 import numpy as np
 
-file_path = r'B:\CODING\ASTRONOMY\spec-2942-54521-0124.fits'
+file_path = r'C:\Users\liqi_\Stellar-Spectroscopy-SDSS\spec-2942-54521-0124.fits'
 
 # Your identified lines with names for the legend
 line_dict = {
