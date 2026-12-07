@@ -11,7 +11,8 @@ line_dict = {
     4861: 'H-beta',
     4340: 'H-gamma',
     5890: 'Sodium (Na)',
-    3933: 'Calcium (Ca II K)'
+    3933: 'Calcium (Ca II K)',
+    3968: 'Calcium (Ca II H)'
 }
 
 try:
