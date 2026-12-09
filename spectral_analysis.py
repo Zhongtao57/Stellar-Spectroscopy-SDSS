@@ -3,7 +3,7 @@ from astropy.io import fits
 from astropy.table import Table
 import numpy as np
 
-file_path = r'B:\CODING\ASTRONOMY\spec-2942-54521-0124.fits'
+file_path = r'C:\Users\liqi_\Stellar-Spectroscopy-SDSS\spec-2942-54521-0124.fits'
 
 # Your identified lines with names for the legend
 line_dict = {
@@ -11,7 +11,8 @@ line_dict = {
     4861: 'H-beta',
     4340: 'H-gamma',
     5890: 'Sodium (Na)',
-    3933: 'Calcium (Ca II K)'
+    3933: 'Calcium (Ca II K)',
+    3968: 'Calcium (Ca II H)'
 }
 
 try:
